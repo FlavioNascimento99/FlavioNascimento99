@@ -1,7 +1,7 @@
 ## Engineering Activity
 
 <!-- ENGINEERING:DAILY:START -->
-### Daily Pulse — 2026-11-29
+### Daily Pulse — 2026-11-30
 
 - Commits today: 0
 - Implementations today: 0
@@ -10,15 +10,15 @@
 
 | Date | Commits | Implementations |
 | --- | ---: | ---: |
+| 2026-11-30 | 0 | 0 |
 | 2026-11-29 | 0 | 0 |
 | 2026-11-28 | 0 | 0 |
 | 2026-11-27 | 0 | 0 |
 | 2026-11-26 | 0 | 0 |
 | 2026-11-25 | 0 | 0 |
 | 2026-11-24 | 0 | 0 |
-| 2026-11-23 | 0 | 0 |
 
-**This week (2026-11-23 — 2026-11-29)**
+**This week (2026-11-30 — 2026-12-06)**
 
 - Commits: 0
 - Implementations: 0
@@ -26,15 +26,15 @@
 <!-- ENGINEERING:DAILY:END -->
 
 <!-- ENGINEERING:WEEKLY:START -->
-### Weekly Feedback — Week 2026-48
+### Weekly Feedback — Week 2026-49
 
-**Period:** 2026-11-23 — 2026-11-29
+**Period:** 2026-11-30 — 2026-12-06
 
 - Commits: 0
 - Implementations: 0
 - Active days: 0
 
-[Full weekly report](https://github.com/FlavioNascimento99/engineering-journal/blob/main/2026/11-november/week-2026-48.md)
+[Full weekly report](https://github.com/FlavioNascimento99/engineering-journal/blob/main/2026/11-november/week-2026-49.md)
 <!-- ENGINEERING:WEEKLY:END -->
 
 <!-- ENGINEERING:ARCHIVE:START -->
